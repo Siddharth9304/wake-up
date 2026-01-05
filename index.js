@@ -44,4 +44,4 @@ setInterval(async () => {
   } catch (err) {
     console.log(err);
   }
-}, 30000)
+}, 300000) 
